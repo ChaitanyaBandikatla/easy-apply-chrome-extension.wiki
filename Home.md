@@ -5,4 +5,4 @@ Easy Apply is an application to automate the work of applying to various job pro
 ## Table of Contents
 1. What is EasyApply?
 2. Why Easy Apply?
-3. How does Easy Apply work?
+3. [How does Easy Apply work?](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/wiki/How-Documentation)
