@@ -1,5 +1,5 @@
 ## **Table of Contents**
-# **1. How to download and run application?
+# 1. How to download and run application?
 
 **Recommended Downloads **
 
