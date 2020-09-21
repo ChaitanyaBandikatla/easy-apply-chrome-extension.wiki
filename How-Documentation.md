@@ -30,15 +30,27 @@
 
 For more details refer to. : https://support.google.com/chrome/a/answer/2714278?hl=en
 
-Post Setup : 
+# **Post Setup : **
 
-1) Logging in/Registration : 
+1)** Logging in/Registration : **
 
 If user is logging in, it can be done on the extension itself, where user can enter the email and password.  <br />
 
 Like shown below : 
 
 ![](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/blob/akashsrikanth-Extension-yml/Resources/Screen%20Shot%202020-09-20%20at%2011.06.58%20PM.png)
+
+If user is a new user there will be a button that links to registration which would open up the easy apply website where user can register.
+
+**2) Using the application : **
+
+User can add several of their applications in the website and fill out forms specific to each role.
+
+The forms once filled will be available to the user for choosing on the extension button.
+
+The user can pick the form he wants to autofill the application with.
+
+
 
 1. Database Design
 
