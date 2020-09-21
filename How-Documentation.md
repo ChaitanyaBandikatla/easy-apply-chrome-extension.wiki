@@ -1,5 +1,47 @@
-## Table of Contents
-1. x
+## **Table of Contents**
+# **1. How to download and run application?
+
+**Recommended Downloads **
+
+* IntelliJ :  https://www.jetbrains.com/idea/ 
+* Visual StudioCode : https://code.visualstudio.com/
+  
+   **Steps :**
+
+1. **Git clone the repo** : command : git clone https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension.git
+
+2. **Setting up the backend flow** : IDE : Import the project on IntelliJ/Eclipse and build the project using maven build configuration.
+
+3.                                  Command : cd Application/easyapply; ./mvnw clean install -Dmaven.javadoc.skip=true -B -V
+
+4.  **Setting up the frontend flow** : command : cd frontend/easyapply; npm install; ng serve;
+
+5. **Setting up the extension flow** : command : cd Extension/; npx nodemon;
+
+**To run the extension : Follow the following steps **
+
+running Chrome OS.
+
+1. Extensions—Sign in to your Google Account on a Chrome device or Chrome Browser on a Windows®, Mac®, or Linux® computer.
+2. Save the app or extension folder on your test device.
+3. Go to chrome://extensions/.
+4. At the top right, turn on Developer mode.
+5. Click Load unpacked.
+6. Find and select the app or extension folder.
+7. Open a new tab in Chrome and then click Apps and then click the app or extension. Make sure it loads and works correctly.
+8. If needed, make changes in the manifest.json file, host the app folder, and retest it. Repeat until the app or extension works correctly.
+
+For more details refer to. : https://support.google.com/chrome/a/answer/2714278?hl=en
+
+
+
+
+
+
+                        
+ 
+
+
 1. Database Design
 
 ### Database Design
