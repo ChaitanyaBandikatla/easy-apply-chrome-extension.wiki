@@ -30,6 +30,17 @@
 
 For more details refer to. : https://support.google.com/chrome/a/answer/2714278?hl=en
 
+Post Setup : 
+
+1) Logging in/Registration : 
+
+If user is logging in, it can be done on the extension itself, where user can enter the email and password.  <br />
+
+Like shown below : 
+
+https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/blob/akashsrikanth-Extension-yml/Resources/Screen%20Shot%202020-09-20%20at%2011.06.58%20PM.png
+
+
 1. Database Design
 
 ### Database Design
