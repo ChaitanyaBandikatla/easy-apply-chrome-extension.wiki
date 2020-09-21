@@ -1,7 +1,7 @@
 ## **Table of Contents**
 # 1. How to download and run application?
 
-**Recommended Downloads **
+**Recommended Downloads** 
 
 * IntelliJ :  https://www.jetbrains.com/idea/ 
 * Visual StudioCode : https://code.visualstudio.com/
