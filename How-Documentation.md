@@ -44,11 +44,11 @@ If user is a new user there will be a button that links to registration which wo
 
 **Using the application :**
 
-User can add several of their applications in the website and fill out forms specific to each role.
+* User can add several of their applications in the website and fill out forms specific to each role.
 
-The forms once filled will be available to the user for choosing on the extension button.
+* The forms once filled will be available to the user for choosing on the extension button.
 
-The user can pick the form he wants to autofill the application with.
+* The user can pick the form he wants to autofill the application with.
 
 
 
