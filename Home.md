@@ -31,7 +31,7 @@ Aspiring job seekers who fill out job applications.
 * As a customer, I should be able to check my job application status and job details using my dashboard.
 
 
-**Features **
+## ** Features **
 
 The application will have three major components. A frontend component to receive the inputs from the user and allow them to customise the fields they want to populate and a google chrome extension to automatically populate the job application. The features that both the components will have are:
 
