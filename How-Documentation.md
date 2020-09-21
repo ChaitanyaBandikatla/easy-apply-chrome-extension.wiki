@@ -32,7 +32,7 @@ For more details refer to. : https://support.google.com/chrome/a/answer/2714278?
 
 # **Post Setup :**
 
-1)**Logging in/Registration :**
+**Logging in/Registration :**
 
 If user is logging in, it can be done on the extension itself, where user can enter the email and password.  <br />
 
@@ -42,7 +42,7 @@ Like shown below :
 
 If user is a new user there will be a button that links to registration which would open up the easy apply website where user can register.
 
-**2) Using the application : **
+**Using the application :**
 
 User can add several of their applications in the website and fill out forms specific to each role.
 
