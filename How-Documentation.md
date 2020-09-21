@@ -30,9 +30,9 @@
 
 For more details refer to. : https://support.google.com/chrome/a/answer/2714278?hl=en
 
-# **Post Setup : **
+# **Post Setup :**
 
-1)** Logging in/Registration : **
+1)**Logging in/Registration :**
 
 If user is logging in, it can be done on the extension itself, where user can enter the email and password.  <br />
 
