@@ -38,8 +38,7 @@ If user is logging in, it can be done on the extension itself, where user can en
 
 Like shown below : 
 
-https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/blob/akashsrikanth-Extension-yml/Resources/Screen%20Shot%202020-09-20%20at%2011.06.58%20PM.png
-
+![](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/blob/akashsrikanth-Extension-yml/Resources/Screen%20Shot%202020-09-20%20at%2011.06.58%20PM.png)
 
 1. Database Design
 
