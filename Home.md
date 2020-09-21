@@ -14,4 +14,4 @@ We target to solve this problem by providing a portal where users can provide th
 
 [![Watch the video](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/blob/master/Resources/Video_thumbnail.png)](https://youtu.be/IRP6AflOPCg)
 
-3. [How does Easy Apply work?](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/wiki/How-Documentation)
+3. **[How does Easy Apply work?](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/wiki/How-Documentation)**
