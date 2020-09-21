@@ -59,6 +59,19 @@ If user is a new user there will be a button that links to registration which wo
 * The user can pick the form he wants to autofill the application with.
 
 
+# **Code Design** 
+
+**Api usage for backend call :** 
+
+Refer to : https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/tree/master/Application/easyapply/src/main/java/com/example/easyapply/controllers - API documentation as comments on the file.
+
+**Extension dependency and call flow :** 
+
+Refer to : https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/blob/master/Extension/manifest.json 
+
+**Front end dependency and call flow :** 
+
+Refer to : https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/blob/master/frontend/easyapply/package.json
 
 
 1. Database Design
