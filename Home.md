@@ -22,10 +22,10 @@ Aspiring job seekers who fill out job applications.
 
 **Use cases:**
 
-As a customer, I should be able to login and logout of the application.
-As a customer, I should be able to create personalized applications of different categories defined by me.
-As a customer, I should be able to select the application I want to use using the Chrome extension.
-As a customer, I should be able to perform CRUD operations on my details in the application.
-As a customer, I should be able to choose what parts of the application that I don’t want to be automatically filled for a specific application.
-As a customer, I should be able to keep track of what roles I have applied to, using the extension.
-As a customer, I should be able to check my job application status and job details using my dashboard.
+* As a customer, I should be able to login and logout of the application.
+* As a customer, I should be able to create personalized applications of different categories defined by me.
+* As a customer, I should be able to select the application I want to use using the Chrome extension.
+* As a customer, I should be able to perform CRUD operations on my details in the application.
+* As a customer, I should be able to choose what parts of the application that I don’t want to be automatically filled for a specific application.
+* As a customer, I should be able to keep track of what roles I have applied to, using the extension.
+* As a customer, I should be able to check my job application status and job details using my dashboard.
