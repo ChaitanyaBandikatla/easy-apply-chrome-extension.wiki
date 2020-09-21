@@ -29,3 +29,24 @@ Aspiring job seekers who fill out job applications.
 * As a customer, I should be able to choose what parts of the application that I don’t want to be automatically filled for a specific application.
 * As a customer, I should be able to keep track of what roles I have applied to, using the extension.
 * As a customer, I should be able to check my job application status and job details using my dashboard.
+
+
+**Features **
+
+The application will have three major components. A frontend component to receive the inputs from the user and allow them to customise the fields they want to populate and a google chrome extension to automatically populate the job application. The features that both the components will have are:
+
+**Frontend Component:**
+
+* Collects information about constant fields (such as Name, Date of Birth, Email, Gender, Phone Number, Veteran Status, Disability Information, etc.).
+* Allows users to add location specific fields (such as address, relocation preferences).
+* Allows users to add job keyword specific fields (such as projects, skills, etc.).
+
+**Google Chrome Extension:**
+
+* Allows users to pick parameters that determine their job application such as location, job keyword, etc.
+* Based on the input, the job application will be auto populated.
+
+**Backend component:**
+* Allow users to Access stores data about the application filed out and stored fields particular to a job profile.
+* Allow user to handle information about login and user information.
+
