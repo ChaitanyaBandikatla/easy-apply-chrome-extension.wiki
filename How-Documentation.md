@@ -46,9 +46,18 @@ If user is a new user there will be a button that links to registration which wo
 
 * User can add several of their applications in the website and fill out forms specific to each role.
 
+* Perform CRUD operations on my details in the application.
+
+* Choose what parts of the application that I don’t want to be automatically filled for a specific application.
+
+* Keep track of what roles applied to, using the extension.
+
+* Check the job application status and job details using my dashboard
+
 * The forms once filled will be available to the user for choosing on the extension button.
 
 * The user can pick the form he wants to autofill the application with.
+
 
 
 
