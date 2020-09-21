@@ -67,6 +67,6 @@ Machine Learning:
 * Testing the chrome extension on job applications from several companies offering different application based systems.
 * Publish as a production ready chrome extension.
 
-
+![](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/blob/akashsrikanth-Extension-yml/Resources/milestones.png)
 
 
