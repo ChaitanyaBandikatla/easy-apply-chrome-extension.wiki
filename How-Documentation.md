@@ -12,7 +12,7 @@
 
 2. **Setting up the backend flow** : IDE : Import the project on IntelliJ/Eclipse and build the project using maven build configuration.
 
-3.Command : cd Application/easyapply; ./mvnw clean install -Dmaven.javadoc.skip=true -B -V
+3. Command : cd Application/easyapply; ./mvnw clean install -Dmaven.javadoc.skip=true -B -V
 
 4.  **Setting up the frontend flow** : command : cd frontend/easyapply; npm install; ng serve;
 
