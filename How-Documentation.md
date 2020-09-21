@@ -6,7 +6,7 @@
 * IntelliJ :  https://www.jetbrains.com/idea/ 
 * Visual StudioCode : https://code.visualstudio.com/
   
-   **Steps :**
+**Build Steps :**
 
 1. **Git clone the repo** : command : git clone https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension.git
 
