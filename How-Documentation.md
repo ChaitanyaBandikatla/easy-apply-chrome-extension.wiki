@@ -17,9 +17,7 @@
 
 5. **Setting up the extension flow** : command : cd Extension/; npx nodemon;
 
-**To run the extension : Follow the following steps **
-
-running Chrome OS.
+**To run the extension : Follow the following steps**
 
 1. Extensions—Sign in to your Google Account on a Chrome device or Chrome Browser on a Windows®, Mac®, or Linux® computer.
 2. Save the app or extension folder on your test device.
@@ -31,15 +29,6 @@ running Chrome OS.
 8. If needed, make changes in the manifest.json file, host the app folder, and retest it. Repeat until the app or extension works correctly.
 
 For more details refer to. : https://support.google.com/chrome/a/answer/2714278?hl=en
-
-
-
-
-
-
-                        
- 
-
 
 1. Database Design
 
