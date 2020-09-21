@@ -83,5 +83,5 @@ We have two main tables:
 1. UserDetails: This will have information related to login
 1. Job Profile Details: This will have details required to populate an application. 
 
-![](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/tree/master/Resources/database.png)
+![](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/blob/master/Resources/Database.png)
 
