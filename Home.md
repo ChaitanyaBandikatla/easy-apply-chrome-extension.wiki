@@ -50,3 +50,7 @@ The application will have three major components. A frontend component to receiv
 * Allow users to Access stores data about the application filed out and stored fields particular to a job profile.
 * Allow user to handle information about login and user information.
 
+Machine Learning:
+
+* Learning features to help identify fraudulent job application and report.
+* Suggest similar and most relevant job profile to users.
