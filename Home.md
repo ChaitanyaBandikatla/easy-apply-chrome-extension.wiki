@@ -15,3 +15,17 @@ We target to solve this problem by providing a portal where users can provide th
 [![Watch the video](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/blob/master/Resources/Video_thumbnail.png)](https://youtu.be/IRP6AflOPCg)
 
 3. **[How does Easy Apply work?](https://github.com/ChaitanyaBandikatla/easy-apply-chrome-extension/wiki/How-Documentation)**
+
+**Customers?**
+
+Aspiring job seekers who fill out job applications.
+
+**Use cases:**
+
+As a customer, I should be able to login and logout of the application.
+As a customer, I should be able to create personalized applications of different categories defined by me.
+As a customer, I should be able to select the application I want to use using the Chrome extension.
+As a customer, I should be able to perform CRUD operations on my details in the application.
+As a customer, I should be able to choose what parts of the application that I don’t want to be automatically filled for a specific application.
+As a customer, I should be able to keep track of what roles I have applied to, using the extension.
+As a customer, I should be able to check my job application status and job details using my dashboard.
