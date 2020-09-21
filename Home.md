@@ -54,3 +54,19 @@ Machine Learning:
 
 * Learning features to help identify fraudulent job application and report.
 * Suggest similar and most relevant job profile to users.
+
+
+# **Milestones**
+	
+* Familiarize ourselves with the process to publish custom chrome extensions
+* Come up with a robust design and architecture of the application.
+* Create a portal for the user to be able to input the various form elements for each application they want to save + the other general UI features for the application.
+* Write up the code for storing the details given by the user in a central location like cloud/server..
+* Work on converting the application into a deployable chrome extension and machine learning models.
+* Integration testing on several chrome browsers on different Operating systems.
+* Testing the chrome extension on job applications from several companies offering different application based systems.
+* Publish as a production ready chrome extension.
+
+
+
+
